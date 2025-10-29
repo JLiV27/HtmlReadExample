@@ -26,7 +26,12 @@ public class HtmlRead {
             String line;
             while ( (line = reader.readLine()) != null ) {
                 if(line.contains("https://")){
-                    System.out.println(line);
+                    String[] letters = line.split("https://");
+                    //System.out.println(letters[1]);
+                    String line2 = letters[1];
+                    String[] letters2 = line2.split("\"");
+                    System.out.println(letters2[0]);
+
                 }
             }
             reader.close();
